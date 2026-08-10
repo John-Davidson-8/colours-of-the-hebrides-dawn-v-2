@@ -1269,6 +1269,18 @@
         "id": "sold_out_badge_color_scheme",
         "label": "t:settings_schema.badges.settings.sold_out_badge_color_scheme.label",
         "default": "scheme-3"
+      },
+     {
+        "type": "color_scheme",
+        "id": "new_arrival_badge_color_scheme",
+        "label": "t:settings_schema.badges.settings.new_arrival_badge_color_scheme.label",
+        "default": "scheme-5"
+      },
+      {
+        "type": "checkbox",
+        "id": "show_new_arrival_badge",
+        "default": true,
+        "label": "Show new arrival badge on product cards"
       }
     ]
   },
